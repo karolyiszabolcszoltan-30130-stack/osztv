@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f2">
+  <title>OSZTV — Felkészülés</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="OSZTV kezdőlap">
+        <span class="brand-mark">O</span><span class="brand-name">OSZTV<span>Felkészülés</span></span>
+      </a>
+      <div class="side-label">TANULÁS</div>
+      <nav class="main-nav" aria-label="Főmenü">
+        <a href="#home" class="nav-link active" data-view="home"><span class="nav-icon nav-home"></span> Áttekintés</a>
+        <a href="#tests" class="nav-link" data-view="tests"><span class="nav-icon nav-tests"></span> Feladatsorok</a>
+        <a href="#admin" class="nav-link" data-view="admin"><span class="nav-icon nav-admin"></span> Kérdéskezelő</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-note"><span class="note-bar"></span><div><strong>Gyakorolj a saját tempódban</strong><p>Nincs regisztráció. A gyakorlás azonnal indul.</p></div></div>
+        <button id="theme-toggle" class="theme-toggle" type="button"><span id="theme-icon">◐</span><span id="theme-label">Sötét mód</span><span class="switch-track"><i></i></span></button>
+        <span class="version-label">OSZTV · Szoftverfejlesztő</span>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menü megnyitása">☰</button>
+        <div class="breadcrumb"><span>OSZTV</span><b>/</b><strong id="page-title">Áttekintés</strong></div>
+        <a class="top-link" href="https://szakmasztar.hu/szakmai-versenyek" target="_blank" rel="noreferrer">Versenyinformáció <span>↗</span></a>
+      </header>
+      <div id="view-root" class="view-root"></div>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+</body>
+</html>
